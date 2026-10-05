@@ -13,7 +13,7 @@ I am an assistant professor at Wayne State University. My research interests lie
 ## Education
 
 * Ph.D. in Computer Science, University of Illinois at Urbana-Champaign
-* M.S., Chinese Academy of Sciences, Institute of Software
+* M.S., Chinese Academy of Sciences
 * B.S., Huazhong University of Science and Technology
 
 ## Prospective Students
