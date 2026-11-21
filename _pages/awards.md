@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 * SDM Doctoral Forum Travel Award (2024)
-* CS PhD Fellow (2023–2024)
+* UIUC CS PhD Fellow (2023–2024)
 * Mavis Future Faculty Fellow (2023)
 * Conference Presentation Award (2023)
 * Conference Presentation Award (2022)
