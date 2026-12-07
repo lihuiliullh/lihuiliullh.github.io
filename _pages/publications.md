@@ -43,6 +43,7 @@ author_profile: true
 
 ### Conferences
 
+1. **eICU-KG: A Leakage-Audited Clinical Knowledge Graph Benchmark for Long-Tail Medication-Concept Ranking.** *NeurIPS @ AIDaR, 2026.* Yosef Shammout, Lihui Liu.
 1. **RLKGC: Reinforcement Learning Retrieval with Large Language Models for Knowledge Graph Completion.** *PAKDD, 2026.* Urshi Barua Teya, Kai Shu, Lihui Liu.
 1. **Neural-Symbolic Logic Query Answering in Non-Euclidean Space.** *PAKDD, 2026.* Lihui Liu.
 1. **Prompt-tuning with Attribute Guidance for Low-resource Entity Matching.** *PAKDD, 2026.* Lihui Liu, Carl Yang.
