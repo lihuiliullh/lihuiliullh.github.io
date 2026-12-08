@@ -21,6 +21,7 @@ author_profile: true
 
 ### Journals
 
+1. **Universal Knowledge Base: A New Generation of Knowledge Management in the Era of Large Language Models** *KDD Exploration, 2026.* Lihui Liu, Kai Shu, Mengdi Huai, Carl Yang
 1. **Unifying Knowledge in Agentic LLMs: Concepts, Methods, and Recent Advancements.** *KDD Exploration, 2025.* Lihui Liu, Kai Shu.
 1. **Neural-Symbolic Reasoning over Knowledge Graphs: A Survey from a Query Perspective.** *KDD Exploration, 2025.* Lihui Liu, Zihao Wang, Hanghang Tong.
 1. **Knowledge Graph Comparative Reasoning for Fact Checking: Problem Definition and Algorithms.** *Data Engineering, 2022.* Lihui Liu, Ruining Zhao, Boxin Du, Yi Ren Fung, Heng Ji, Jiejun Xu, Hanghang Tong.
@@ -34,7 +35,7 @@ author_profile: true
 1. **A Survey of Unifying Large Language Models with Graph Learning: Concepts, Methods, and Recent Advancements for Text-attributed Graph**
 1. **A Survey of Process Reward Models in the Lifecycle of Large Language Models**
 
-1. **Universal Knowledge Base: A New Generation of Knowledge Management in the Era of Large Language Models**
+
 1. **HiKGC: Hyper-Relational Knowledge Graphs Completion with Neural Logical Operators**
 1. **Robust Conformal Consensus: Multi-Agent LLM-as-a-Judge Interval Evaluation with Conformal Prediction**
 
@@ -43,6 +44,7 @@ author_profile: true
 
 ### Conferences
 
+1. **AI Agents in Mathematics Education: An Agent-Centered Systematic Review of Design and Learning Outcomes.** *AERA, 2026.* Meina Zhu, Lihui Liu.
 1. **eICU-KG: A Leakage-Audited Clinical Knowledge Graph Benchmark for Long-Tail Medication-Concept Ranking.** *NeurIPS @ AIDaR, 2026.* Yosef Shammout, Lihui Liu.
 1. **RLKGC: Reinforcement Learning Retrieval with Large Language Models for Knowledge Graph Completion.** *PAKDD, 2026.* Urshi Barua Teya, Kai Shu, Lihui Liu.
 1. **Neural-Symbolic Logic Query Answering in Non-Euclidean Space.** *PAKDD, 2026.* Lihui Liu.
