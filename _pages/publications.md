@@ -35,6 +35,11 @@ author_profile: true
 1. **A Survey of Unifying Large Language Models with Graph Learning: Concepts, Methods, and Recent Advancements for Text-attributed Graph**
 1. **A Survey of Process Reward Models in the Lifecycle of Large Language Models**
 
+1. **Knowledge Graphs in Genomics: A Survey of Construction, GWASApplications, Multi-Omics Integration, and Drug Discovery** Muhammad Amin, Lihui Liu. 
+1. **Knowledge Graphs in Education: A Survey of Research Directions, Applications, and Emerging Trends** Tustee Mazumdar, Lihui Liu. 
+1. **Explainable Artificial Intelligence (XAI): Making Intelligent Systems Transparent** Mariah Tasnim Molla, Yuzhong Chen, Lihui Liu.
+1. **AlzKG: Dynamic Integration of Knowledge Graph for Alzheimer’s Disease Precision Medicine** Mayank Dwived, Lihui Liu.
+
 
 1. **HiKGC: Hyper-Relational Knowledge Graphs Completion with Neural Logical Operators**
 1. **Robust Conformal Consensus: Multi-Agent LLM-as-a-Judge Interval Evaluation with Conformal Prediction**
@@ -44,7 +49,7 @@ author_profile: true
 
 ### Conferences
 
-1. **AI Agents in Mathematics Education: An Agent-Centered Systematic Review of Design and Learning Outcomes.** *AERA, 2026.* Meina Zhu, Lihui Liu.
+1. **AI Agents in Mathematics Education: An Agent-Centered Systematic Review of Design and Learning Outcomes.** *AERA, 2026.* X Zhu, Meina Zhu & Lihui Liu.
 1. **eICU-KG: A Leakage-Audited Clinical Knowledge Graph Benchmark for Long-Tail Medication-Concept Ranking.** *NeurIPS @ AIDaR, 2026.* Yosef Shammout, Lihui Liu.
 1. **RLKGC: Reinforcement Learning Retrieval with Large Language Models for Knowledge Graph Completion.** *PAKDD, 2026.* Urshi Barua Teya, Kai Shu, Lihui Liu.
 1. **Neural-Symbolic Logic Query Answering in Non-Euclidean Space.** *PAKDD, 2026.* Lihui Liu.
