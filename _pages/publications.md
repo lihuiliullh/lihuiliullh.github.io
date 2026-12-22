@@ -49,6 +49,7 @@ author_profile: true
 
 ### Conferences
 
+1. **THeGCN: Temporal Heterophilic Graph Convolutional Network.** *WSDM, 2027.* Yuchen Yan, et al., Lihui Liu, Hanghang Tong.
 1. **AI Agents in Mathematics Education: An Agent-Centered Systematic Review of Design and Learning Outcomes.** *AERA, 2026.* X Zhu, Meina Zhu & Lihui Liu.
 1. **eICU-KG: A Leakage-Audited Clinical Knowledge Graph Benchmark for Long-Tail Medication-Concept Ranking.** *NeurIPS @ AIDaR, 2026.* Yosef Shammout, Lihui Liu.
 1. **RLKGC: Reinforcement Learning Retrieval with Large Language Models for Knowledge Graph Completion.** *PAKDD, 2026.* Urshi Barua Teya, Kai Shu, Lihui Liu.
